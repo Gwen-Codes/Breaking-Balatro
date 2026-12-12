@@ -12,7 +12,7 @@ SMODS.Joker {
         return { vars = { card.ability.extra.sell_value } }
     end,
     calculate = function(self, card, context)
-        if context.end_of_round and context.game_over == false and context.main_eval and not context.blueprint then
+        if context.ante_change and context.game_over == false and context.main_eval and not context.blueprint then
             for _, area in ipairs({ G.jokers }) do
                 for _, other_card in ipairs(area.cards) do
                     if other_card.set_cost then
